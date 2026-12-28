@@ -3,11 +3,11 @@
 **Date:** December 2026 &nbsp;·&nbsp; **Category:** Licensing / identity &nbsp;·&nbsp; **Priority:** Medium (paid software not usable) &nbsp;·&nbsp; **Status:** Resolved
 
 ## Issue
-The user was paying for an Adobe subscription, but the Adobe app on his laptop wasn't recognizing it.
+The user was paying for an Adobe subscription, but the Adobe Acrobat app on his laptop wasn't recognizing it.
 
 ## Environment
 - **Device:** HP Pavilion Laptop 15-eh3xxx, Windows 11 Home
-- **Software:** Adobe desktop app with a paid subscription *(add the app name, e.g. Acrobat)*
+- **Software:** Adobe Acrobat desktop app with a paid subscription 
 
 ## Triage
 1. Checked which Adobe account the app was signed in to.
@@ -15,7 +15,7 @@ The user was paying for an Adobe subscription, but the Adobe app on his laptop w
 3. The app was signed in to the profile **without** the subscription, so it treated him as an unpaid user.
 
 ## Resolution
-1. Signed out of the Adobe app. *(confirm)*
+1. Signed out of the Adobe Acrobat app. 
 2. Signed back in with his email and chose the **profile that has the active subscription**.
 3. Confirmed the app now showed the subscription.
 
