@@ -18,11 +18,11 @@ The user wanted to work faster on his laptop and asked for some time-saving tips
 | **Alt + Tab** | Switch between open windows |
 
 ## Approach
-- Showed each shortcut live, then had the user try it himself. *(confirm)*
+- Showed each shortcut live, then had the user try it himself.
 - Kept the list short so it was easy to remember.
 
 ## Outcome
-- The user could use all four shortcuts on his own by the end of the session. *(confirm)*
+- The user could use all four shortcuts on his own by the end of the session.
 
 ## Lessons learned
 - A short, hands-on lesson sticks better than a long list of tips.
